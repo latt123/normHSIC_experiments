@@ -8,7 +8,6 @@ Analysis of 12 spatial single cell RNAseq visium datasets of pituitary tumors.
 # Structure
 - `simulate_data.py' Generating simulate data sets following experiment design in Gretton et al. 2007, A Kernel Statistical Test of Independence. Datasets simulated varying sample size, dimension, source distribution and parameter for strength of dependence signal. 
 - `snakemake/` snakemake pipeline for running both methods (normHSIC and SPARKX) on all 12 datasets. 
-used for kernels. 
 - `analysis/` 
     - `analysis.qmd` Quarto file summarising analysis
     - `top_genes.py` Python script to generate csv files of lists of the highest ranked (SVG) for each dataset and method.

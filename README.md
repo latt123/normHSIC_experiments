@@ -1,12 +1,12 @@
-Code to reproduce the analysis in "A Normalised Kernel Test for Independence". 
+Code to reproduce the analysis in [A Normalised Kernel Test for Independence](https://arxiv.org/pdf/2612.18569). 
 
 # Data Availability
 - Experimental Visium Spatial scRNAseq datasets. 
 
 # Folders
 - `config`: Environment files to recreate conda environments to run normHSIC (`knit_env`) and SPARKX (`SPARKX_env`).
-- `hsic_comparison`: Analysis comparing normHSIC and HSIC on simulated datasets. Corresponding to Section 4 of "A Normalised Kernel Test for Independence".
-- `visium_pituitary_analysis`: Analysis of normHSIC and SPARKX on Visium Spatial scRNAseq samples of pituitary tumours. Corresponding to Sections 5.2 and 5.3 of "A Normalised Kernel Test for Independence".
+- `hsic_comparison`: Analysis comparing normHSIC and HSIC on simulated datasets in Section 4 of paper.
+- `visium_pituitary_analysis`: Analysis of normHSIC and SPARKX on Visium Spatial scRNAseq samples of pituitary tumours, publicly available on the Array Express website (E-MTAB-18039), in Sections 5.2 and 5.3 of paper. 
 
 # knit package 
 NormHSIC implemented with [`knit`](https://github.com/latt123/knit) (Kernel Normalised Independence Test) package.

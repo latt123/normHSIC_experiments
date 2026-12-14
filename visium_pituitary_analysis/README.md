@@ -1,8 +1,8 @@
-Code to reproduce Section 5.2, 5.3 of "A Normalised Kernel Independence Test". 
+Code to reproduce Section 5.2, 5.3 of [A Normalised Kernel Test for Independence](https://arxiv.org/pdf/2612.18569). 
 
 Experiments comparing the output of spatially variable gene (SVG) selection methods normHSIC ("A Normalised Kernel Independence Test") and SPARKX (Zhu, J., S. Sun, and X. Zhou. 2021. “SPARK-X: non-parametric modeling enables scalable and robust detection of spatial expression patterns for large spatial transcriptomic studies.”).
 
-Analysis of 12 spatial single cell RNAseq visium datasets of pituitary tumors. 
+Analysis of 12 spatial single cell RNAseq visium datasets of pituitary tumors, publicly available on the Array Express website (E-MTAB-18039). 
 
 
 # Structure
@@ -38,3 +38,5 @@ Environment requirements are in `config` folder.
 4. **Configure paths:** Edit paths in Snakefile and ``.smk' rules files.
 
 5. **Run snakemake**
+
+https://arxiv.org/pdf/2612.18569

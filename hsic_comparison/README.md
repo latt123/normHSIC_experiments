@@ -1,4 +1,4 @@
-Code to reproduce Section 4 of "A Normalised Kernel Independence Test". 
+Code to reproduce Section 4 of [A Normalised Kernel Test for Independence](https://arxiv.org/pdf/2612.18569). 
 
 Experiments measuring the empirical power and level of kernel independence tests normHSIC ("A Normalised Kernel Independence Test") and HSIC (Gretton et al. 2007, "A Kernel Statistical Test of Independence"). 
 
